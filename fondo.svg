@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
+<!-- Fondo de código binario: se repite sin costuras -->
+<rect width="384" height="384" fill="#000"/>
+<g font-family="Courier New,Courier,monospace" font-size="13" font-weight="bold">
+<text x="14 50 86 122 146 170 326 362" y="12" fill="#0d4a24">11010000</text>
+<text x="98 218 254 290" y="12" fill="#128a3e">1001</text>
+<text x="158 242 374" y="12" fill="#1fb555">110</text>
+<text x="26 38 62 74 110 194 314 350" y="12" fill="#4be38a">01110101</text>
+<text x="266 278" y="12" fill="#d4ffe2">01</text>
+<text x="14 50 122 134 170 230 266 326 338 362" y="28" fill="#0d4a24">1101001111</text>
+<text x="86 98 182" y="28" fill="#128a3e">101</text>
+<text x="218 242 254 290 374" y="28" fill="#1fb555">11011</text>
+<text x="110 158 194 314" y="28" fill="#4be38a">1001</text>
+<text x="26 38 62 74 350" y="28" fill="#d4ffe2">01010</text>
+<text x="122 170 206 230 266 302 326 338" y="44" fill="#0d4a24">00010101</text>
+<text x="14 86 182" y="44" fill="#128a3e">000</text>
+<text x="26 98 218 254 290" y="44" fill="#1fb555">11011</text>
+<text x="62 110 158 242 314 374" y="44" fill="#4be38a">110000</text>
+<text x="194" y="44" fill="#d4ffe2">1</text>
+<text x="2 38 122 146 170 230 266 278 326 338 350" y="60" fill="#0d4a24">10011000110</text>
+<text x="86 134" y="60" fill="#128a3e">00</text>
+<text x="14 26 98 182 194 218" y="60" fill="#1fb555">100111</text>
+<text x="62 158 242 254 290 374" y="60" fill="#4be38a">110100</text>
+<text x="110 314" y="60" fill="#d4ffe2">00</text>
+<text x="2 110 122 170 266 278 302 338 350" y="76" fill="#0d4a24">001011001</text>
+<text x="50 134 146 362" y="76" fill="#128a3e">1010</text>
+<text x="14 86 182" y="76" fill="#1fb555">011</text>
+<text x="26 98 194 218 290 374" y="76" fill="#4be38a">001011</text>
+<text x="62 158 242 254" y="76" fill="#d4ffe2">1111</text>
+<text x="110 170 230 254 266 278 314 326" y="92" fill="#0d4a24">11011110</text>
+<text x="50 134 146 362" y="92" fill="#128a3e">1000</text>
+<text x="86 158 182 242" y="92" fill="#1fb555">0110</text>
+<text x="14 26 194 218" y="92" fill="#4be38a">1000</text>
+<text x="98 290 374" y="92" fill="#d4ffe2">001</text>
+<text x="62 98 110 170 206 254 302 338" y="108" fill="#0d4a24">11100100</text>
+<text x="350 362" y="108" fill="#128a3e">00</text>
+<text x="50 86 134 146 158" y="108" fill="#1fb555">01111</text>
+<text x="182 218 242 374" y="108" fill="#4be38a">1101</text>
+<text x="14 26 194" y="108" fill="#d4ffe2">100</text>
+<text x="38 74 110 170 194 230 254 278 290 302 314 326" y="124" fill="#0d4a24">101101100001</text>
+<text x="2 338 350" y="124" fill="#128a3e">101</text>
+<text x="50 134 146 362" y="124" fill="#1fb555">1001</text>
+<text x="86 158 182 242" y="124" fill="#4be38a">1000</text>
+<text x="218 374" y="124" fill="#d4ffe2">10</text>
+<text x="14 26 38 74 110 170 194 254 266 278" y="140" fill="#0d4a24">0001111110</text>
+<text x="122 338" y="140" fill="#128a3e">00</text>
+<text x="2 50 134 146 218 350 362" y="140" fill="#1fb555">0011001</text>
+<text x="86 158 182 242" y="140" fill="#d4ffe2">1010</text>
+<text x="14 38 62 74 98 110 182 206 266 278 290 302 326" y="156" fill="#0d4a24">1101000011010</text>
+<text x="26 122 170 338" y="156" fill="#128a3e">0111</text>
+<text x="2 158 350 362" y="156" fill="#1fb555">1100</text>
+<text x="50 134 146 218" y="156" fill="#4be38a">1101</text>
+<text x="86" y="156" fill="#d4ffe2">0</text>
+<text x="38 182 230 242 266 290 314 374" y="172" fill="#0d4a24">10010101</text>
+<text x="14 62 86 194" y="172" fill="#128a3e">0011</text>
+<text x="26 122 158 170 338" y="172" fill="#1fb555">11011</text>
+<text x="2 50 134 146 350 362" y="172" fill="#4be38a">010010</text>
+<text x="218" y="172" fill="#d4ffe2">1</text>
+<text x="38 74 98 110 230 278 302 314 326 374" y="188" fill="#0d4a24">0100001110</text>
+<text x="14 62 86" y="188" fill="#128a3e">110</text>
+<text x="122 170 194 338" y="188" fill="#1fb555">1011</text>
+<text x="26 158 362" y="188" fill="#4be38a">111</text>
+<text x="2 50 134 146 218 350" y="188" fill="#d4ffe2">111010</text>
+<text x="2 38 50 74 98 110 230 242 266 278 326" y="204" fill="#0d4a24">10100101110</text>
+<text x="206 254 302" y="204" fill="#128a3e">000</text>
+<text x="14 62 86 122 194 338" y="204" fill="#1fb555">100010</text>
+<text x="158 170" y="204" fill="#4be38a">00</text>
+<text x="26 362" y="204" fill="#d4ffe2">00</text>
+<text x="2 26 38 74 110 134 218 230 242 266" y="220" fill="#0d4a24">1110011100</text>
+<text x="206 302 374" y="220" fill="#128a3e">101</text>
+<text x="14 62 86 254" y="220" fill="#1fb555">1000</text>
+<text x="122 158 194 338 362" y="220" fill="#4be38a">01000</text>
+<text x="170" y="220" fill="#d4ffe2">0</text>
+<text x="2 26 38 74 170 230 266 314 326" y="236" fill="#0d4a24">110011000</text>
+<text x="374" y="236" fill="#128a3e">0</text>
+<text x="62 206 254 302" y="236" fill="#1fb555">0101</text>
+<text x="14 86 122 338" y="236" fill="#4be38a">1110</text>
+<text x="158 194 362" y="236" fill="#d4ffe2">100</text>
+<text x="2 26 50 98 110 134 146 158 170 182 266 278 326 350 362" y="252" fill="#0d4a24">101111001101011</text>
+<text x="206 302 374" y="252" fill="#1fb555">000</text>
+<text x="62 86 254 338" y="252" fill="#4be38a">1111</text>
+<text x="14 122" y="252" fill="#d4ffe2">10</text>
+<text x="38 50 110 146 158 170 194 230 242 266 290 314 326 362" y="268" fill="#0d4a24">11110100010010</text>
+<text x="122 278 350" y="268" fill="#128a3e">110</text>
+<text x="14 374" y="268" fill="#1fb555">11</text>
+<text x="62 206 302" y="268" fill="#4be38a">000</text>
+<text x="86 254 338" y="268" fill="#d4ffe2">010</text>
+<text x="26 50 98 158 218 266 290 326 338" y="284" fill="#0d4a24">010100101</text>
+<text x="38 278 350" y="284" fill="#128a3e">001</text>
+<text x="122 374" y="284" fill="#1fb555">00</text>
+<text x="14" y="284" fill="#4be38a">0</text>
+<text x="62 206 302" y="284" fill="#d4ffe2">011</text>
+<text x="2 26 74 86 134 158 194 218 242 254 338" y="300" fill="#0d4a24">01010101000</text>
+<text x="38 110 230 266 278 314 326 350" y="300" fill="#128a3e">10111000</text>
+<text x="122" y="300" fill="#1fb555">1</text>
+<text x="14 374" y="300" fill="#4be38a">00</text>
+<text x="206" y="300" fill="#d4ffe2">0</text>
+<text x="2 50 134 146 170 194 206 242 362" y="316" fill="#0d4a24">101000011</text>
+<text x="26 38 62 110 158 314" y="316" fill="#128a3e">011101</text>
+<text x="122 230 266 278 326 350" y="316" fill="#1fb555">101011</text>
+<text x="374" y="316" fill="#4be38a">1</text>
+<text x="14" y="316" fill="#d4ffe2">0</text>
+<text x="2 50 86 98 146 170 182 206 242 338" y="332" fill="#0d4a24">1010010010</text>
+<text x="26 62 110 158 194 314" y="332" fill="#128a3e">100111</text>
+<text x="38 278 326 350" y="332" fill="#1fb555">1010</text>
+<text x="122 230 266" y="332" fill="#4be38a">111</text>
+<text x="374" y="332" fill="#d4ffe2">0</text>
+<text x="86 98 170 182 218 302 338" y="348" fill="#0d4a24">0010011</text>
+<text x="62 74 158 194 242 374" y="348" fill="#128a3e">110111</text>
+<text x="26 38 110 278 314 350" y="348" fill="#1fb555">000110</text>
+<text x="122 326" y="348" fill="#4be38a">00</text>
+<text x="230 266" y="348" fill="#d4ffe2">00</text>
+<text x="14 50 134 146 230 290 362" y="364" fill="#0d4a24">1111100</text>
+<text x="218 242 374" y="364" fill="#128a3e">001</text>
+<text x="26 62 74 110 158 194 314" y="364" fill="#1fb555">0000100</text>
+<text x="38 266 278 350" y="364" fill="#4be38a">1100</text>
+<text x="122 326" y="364" fill="#d4ffe2">01</text>
+<text x="2 50 86 122 134 146 170 182 206 326 338" y="380" fill="#0d4a24">11101111100</text>
+<text x="218 254 290" y="380" fill="#128a3e">001</text>
+<text x="62 74 110 158 194 242 314 374" y="380" fill="#1fb555">00011010</text>
+<text x="26 266 278 350" y="380" fill="#4be38a">0011</text>
+<text x="38" y="380" fill="#d4ffe2">0</text>
+</g>
+</svg>

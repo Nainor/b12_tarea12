@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<!--
+  ================================================================
+   COMO EDITAR (use Cmd+F / Ctrl+F para achar cada item):
+
+   1. "SEU TEXTO COMEÇA AQUI"  → o texto do post fica ali
+   2. "El enigma de P vs NP"   → título do post (aparece 3 vezes)
+   3. "Lucas"              → seu nome (aparece 2 vezes)
+   4. "Mi Blog de Tecnología"  → nome do blog (aparece 3 vezes)
+
+   O fundo de código binário é o arquivo fondo.svg: suba ele junto
+   com este index.html no GitHub.
+  ================================================================
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi Blog de Tecnología: El enigma de P vs NP</title>
+<style>
+  body {
+    margin: 0;
+    padding: 30px 10px;
+    background: #000 url("fondo.svg");
+    color: #ccc;
+    font: 14px Georgia, "Times New Roman", serif;
+    text-align: center;
+  }
+
+  a:link    { color: #99aadd; }
+  a:visited { color: #aa77aa; }
+  a:hover   { color: #aadd99; }
+
+  #outer-wrapper {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 10px 20px 20px;
+    text-align: left;
+    background: rgba(0, 0, 0, .9);
+    border: 1px solid #333;
+  }
+
+  /* ----- cabeçalho ----- */
+  #header-wrapper {
+    margin: 10px 0 20px;
+    border: 1px solid #333;
+  }
+
+  #header {
+    margin: 5px;
+    border: 1px solid #333;
+    text-align: center;
+  }
+
+  #header h1 {
+    margin: 0;
+    padding: 22px 20px 6px;
+    font: normal 30px/1.2 Georgia, "Times New Roman", serif;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+  }
+
+  #header h1 a {
+    color: #fff;
+    text-decoration: none;
+  }
+
+  #header .description {
+    margin: 0;
+    padding: 0 20px 18px;
+    font: 11px/1.4 "Trebuchet MS", Trebuchet, Arial, Verdana, sans-serif;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: #999;
+  }
+
+  /* ----- colunas ----- */
+  #content-wrapper {
+    display: flex;
+    gap: 34px;
+  }
+
+  #main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  #sidebar {
+    flex: 0 0 210px;
+  }
+
+  /* ----- post ----- */
+  h2.date-header {
+    margin: 1.5em 0 .5em;
+    font: normal 11px/1.4 "Trebuchet MS", Trebuchet, Arial, Verdana, sans-serif;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: #999;
+  }
+
+  .post {
+    margin: .5em 0 1.5em;
+    padding-bottom: 1.5em;
+    border-bottom: 1px dotted #444;
+  }
+
+  .post-title {
+    margin: .25em 0 0;
+    padding: 0 0 4px;
+    font: normal 21px/1.4 Georgia, "Times New Roman", serif;
+    color: #ffcc66;
+  }
+
+  .post-subtitle {
+    margin: .3em 0 0;
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.55;
+    color: #b5b5b5;
+  }
+
+  .post-body {
+    margin: 1em 0 .75em;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #ddd;
+  }
+
+  .post-body p {
+    margin: 0 0 1em;
+  }
+
+  .post-footer {
+    margin: .75em 0;
+    font: 11px/1.6 "Trebuchet MS", Trebuchet, Arial, Verdana, sans-serif;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #999;
+  }
+
+  /* ----- barra lateral ----- */
+  #sidebar h2 {
+    margin: 1.5em 0 .75em;
+    font: normal 11px/1.4 "Trebuchet MS", Trebuchet, Arial, Verdana, sans-serif;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: #999;
+  }
+
+  #sidebar .widget {
+    margin: 0 0 1.5em;
+    padding: 0 0 1.5em;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #bbb;
+    border-bottom: 1px dotted #444;
+  }
+
+  #sidebar p {
+    margin: 0;
+  }
+
+  #sidebar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  #sidebar ul ul {
+    margin-left: 14px;
+  }
+
+  #sidebar li {
+    padding: .15em 0;
+  }
+
+  /* ----- rodapé ----- */
+  #footer {
+    margin-top: 16px;
+    font: 11px "Trebuchet MS", Trebuchet, Arial, Verdana, sans-serif;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    text-align: center;
+    color: #777;
+  }
+
+  /* ----- celular ----- */
+  @media (max-width: 700px) {
+    body { padding: 10px 6px; }
+    #outer-wrapper { padding: 6px 14px 16px; }
+    #header h1 { font-size: 22px; letter-spacing: .12em; }
+    #content-wrapper { flex-direction: column; gap: 0; }
+    #sidebar { flex: none; }
+  }
+</style>
+</head>
+<body>
+
+<div id="outer-wrapper">
+
+  <div id="header-wrapper">
+    <div id="header">
+      <h1><a href="./">Mi Blog de Tecnología</a></h1>
+      <p class="description">Un blog sobre tecnología, internet y el futuro</p>
+    </div>
+  </div>
+
+  <div id="content-wrapper">
+
+    <div id="main">
+      <h2 class="date-header">lunes, 7 de diciembre de 2026</h2>
+
+      <div class="post" id="entrada">
+        <h3 class="post-title">El enigma de P vs NP</h3>
+        <p class="post-subtitle">Con los avances de la IA, una pregunta planteada en los años 70 ha vuelto a ser noticia: ¿habremos descubierto por fin si P es igual a NP? Por ahora, la respuesta es no.</p>
+
+        <div class="post-body">
+          <!-- ================ ✏️ SEU TEXTO COMEÇA AQUI ================
+               Cada parágrafo fica entre <p> e </p>.
+          ============================================================== -->
+
+          <p>En 1971, el informático Stephen Cook escribió el artículo “The Complexity of Theorem-Proving Procedures”, en el que planteó esta pregunta. P son los problemas que un ordenador puede resolver rápidamente, como contar las letras de una palabra, y NP, los problemas cuya solución es fácil de comprobar, aunque quizás sea difícil de encontrar, como un juego de sudoku gigante. Así nació un enigma que posiblemente definirá el futuro de la IA: ¿será P igual a NP? O sea, ¿todo problema fácil de comprobar será también fácil de resolver?</p>
+
+          <p>Si se demuestra que P es distinto de NP, como piensa la mayoría de los expertos, creo que será un jarro de agua fría para los entusiastas de la tecnología, porque significará que hay problemas que ni las máquinas ni las personas podrán resolver rápido.</p>
+
+          <p>Ahora bien, si conseguimos demostrar que P es igual a NP y encontrar un método rápido, estoy seguro de que habrá sido el mayor avance del siglo XXI, porque es probable que la IA dé un salto enorme en el aprendizaje, la planificación y las matemáticas. Pero eso no significa que la IA pueda hacerlo todo sola, sin un humano que la supervise.</p>
+
+          <p>Personalmente, considero que P es distinto de NP: me cuesta creer que exista ese método tan maravilloso y, aunque exista, dudo que alguien lo encuentre en este siglo.</p>
+
+          <!-- ================ ✏️ SEU TEXTO TERMINA AQUI ================ -->
+        </div>
+
+        <div class="post-footer">
+          Publicado por Lucas<br>
+          Etiquetas: tecnología
+        </div>
+      </div>
+    </div>
+
+    <div id="sidebar">
+      <div class="widget">
+        <h2>Datos personales</h2>
+        <p><strong>Lucas</strong><br>Estudiante de español y fan de la tecnología.</p>
+      </div>
+
+      <div class="widget">
+        <h2>Archivo del blog</h2>
+        <ul>
+          <li>▼ 2026 (1)
+            <ul>
+              <li>▼ diciembre (1)
+                <ul>
+                  <li><a href="#entrada">El enigma de P vs NP</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <div id="footer">Mi Blog de Tecnología · 2026</div>
+
+</div>
+
+</body>
+</html>
